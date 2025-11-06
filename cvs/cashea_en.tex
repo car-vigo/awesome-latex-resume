@@ -1,0 +1,148 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     CV Data Configuration
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% LANGUAGE: Set 'en' for English or 'es' for Spanish
+\newcommand{\cvLang}{en}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Personal Information
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\cvFirstName}{Carlos}
+\newcommand{\cvLastName}{Vigo}
+\newcommand{\cvEmail}{c.vigocarlos@gmail.com}
+\newcommand{\cvPhone}{(+54) 1161085488}
+\newcommand{\cvLocation}{Buenos Aires, Argentina}
+\newcommand{\cvLinkedIn}{https://www.linkedin.com/in/car-vigo/}
+
+% Professional title
+\position{Lead Software Engineer in Test}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Skills
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\cvSkillLanguages}{Python, TypeScript, JavaScript, SQL, LaTeX}
+\newcommand{\cvSkillFrameworks}{Playwright, Selenium, Appium, Pytest, Cypress, Cucumber, Robot Framework}
+% \newcommand{\cvSkillDatabases}{MySQL, PostgreSQL (with PostGIS), Neo4j, Oracle, SQLite}
+\newcommand{\cvSkillTechnologies}{GitLab, Azure, Docker, GitHub Actions, Jenkins, Jira, Linux, Postman}
+\newcommand{\cvSkillPractices}{English B2, Public Speaking, Presentation Skills, Agile, Scrum, CI/CD, BDD, Page Object Model}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Experience
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\loadExperienceData}{
+    % Experience 1
+    \cventry
+    {Software Quality Architect}
+    {Baufest}
+    {Buenos Aires, Argentina}
+    {April 2020 -- Present}
+    {\begin{cvitems}
+        \vspace{0.5mm}
+        \item {Defined and executed the QA strategy for multiple clients, leading quality engineering teams and collaborating with stakeholders to achieve 95\% client satisfaction.}
+        \item {Promoted a culture of quality and knowledge sharing, raising the technical bar and productivity for 10+ engineers through mentoring, expert support, and the standardization of QA workflows and tools.}
+        \item {Led root cause analysis on complex automation challenges, designing Proofs of Concept (PoCs) to unblock critical issues and enable full regression coverage.}
+        \item {Continuously improved QA workflows by creating a reusable accelerator framework that reduced project setup time from days to hours.}
+        \item {Designed and implemented an audit reporting system to ensure 100\% traceability of the test environment, automatically capturing the versions of each container and configuration file used in every execution.}
+    \end{cvitems}}
+    
+    % Experience 2
+    \cventry
+    {Lead Software Engineer in Test}
+    {Baufest - INVAP}
+    {Bariloche, Argentina}
+    {August 2023 -- September 2025}
+    {\begin{cvitems}
+        \vspace{0.5mm}
+        \item {Led test planning efforts and owned the quality strategy for a mission-critical radar monitoring platform, aligning coverage with product scope and risks.}
+        \item {Guided the team in test case design and automation strategy for a complex system with API, RabbitMQ, and Docker integrations, achieving 80\% backend coverage.}
+        \item {Ensured rigorous standards for documentation and traceability by eliminating 100\% of errors in certification documents through the implementation of a centralized LaTeX project.}
+        \item {Reduced core feature test environment setup from 1 day to 10 minutes by creating an orchestration bash script to simulate states across multiple subsystem mocks.}
+    \end{cvitems}}
+
+
+    % Experience 3
+    \cventry
+    {Test Automation Engineer}
+    {Baufest - Everdriven}
+    {United States}
+    {January 2023 -- August 2023}
+    {\begin{cvitems}
+        \vspace{0.5mm}
+        \item {Executed the QA strategy for a student transportation platform, ensuring reliability across its web and mobile ecosystem}
+        \item {Improved quality metrics and pipeline efficiency by shortening regression runs by 25+ minutes through session reuse.}
+        \item {Automated the visibility of quality metrics by integrating Playwright with the Jira Xray API, ensuring immediate synchronization of results.}
+    \end{cvitems}}
+    
+    % Experience 4
+    \cventry
+    {Test Automation Engineer}
+    {Baufest - Magint Global}
+    {United States}
+    {September 2022 -- January 2023}
+    {\begin{cvitems}
+        \vspace{0.5mm}
+        \item {Contributed to the quality strategy for a data-driven talent search platform, ensuring the reliability of its data visualizations and complex filters.}
+        \item {Implemented a mandatory CI/CD quality gate, improving the defect lifecycle by providing accelerated feedback to developers on every pull request.}
+    \end{cvitems}}
+
+    % Experience 5
+    
+    \cventry
+    {Test Automation Engineer}
+    {Baufest - Interbanking}
+    {Buenos Aires, Argentina}
+    {June 2021 -- September 2022}
+    {\begin{cvitems}
+        \vspace{0.5mm}
+        \item {Mentored and guided a team of 3 junior QA engineers through their onboarding, teaching them test case design, defect reporting, and automation principles.}
+        \item {Ensured 100\% traceability in the QA lifecycle by integrating the framework with Jira Xray for automatic case and report synchronization.}
+    \end{cvitems}}
+
+
+    % Experience 6
+    \cventry
+    {Software Quality Analyst}
+    {Baufest - Constrans}
+    {Lima, Perú}
+    {April 2020 -- June 2021}
+    {\begin{cvitems}
+        \vspace{0.5mm}
+        \item {Owned the defect lifecycle, from bug triage to resolution, as the sole QA for an end-to-end logistics platform.}
+        \item {Performed root cause analysis for critical business errors, using advanced SQL queries to validate complex calculations and prevent billing and logistics failures.}
+    \end{cvitems}}
+
+
+
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Projects
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\loadProjectsData}{
+    \vspace{-3mm}
+    \cventry
+    {}
+    {QA Automation Mentorship Program \vspace{-5mm}}
+    {Testing, Automation, Professional Development \vspace{-5mm}}
+    {}
+    {\begin{cvsectionnormaltext}
+        \item{Mentored and trained two professionals with no prior testing experience, developing them into Mid-Level QAs; one now leads a QA project.}
+    \end{cvsectionnormaltext}}
+    
+    \vspace{-5mm}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Education
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\loadEducationData}{
+    \vspace{-3mm}
+    \cventry
+    {}
+    {National University of Avellaneda \vspace{-5mm}}
+    {Buenos Aires, Argentina \vspace{-5mm}}
+    {2018 -- 2022 (Incomplete) \vspace{-5mm}}
+    {\begin{cvsectionnormaltext} 
+        \item{Computer Engineering}
+    \end{cvsectionnormaltext}}
+}

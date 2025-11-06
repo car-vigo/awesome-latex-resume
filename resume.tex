@@ -1,25 +1,30 @@
 %!TEX TS-program = xelatex
 %!TEX encoding = UTF-8 Unicode
-% Awesome CV LaTeX Template
+% Awesome CV LaTeX Template - SIMPLIFIED VERSION
 %
-% This template has been downloaded from:
+% Original template from:
 % https://github.com/posquit0/Awesome-CV
 %
 % Author:
 % Claud D. Park <posquit0.bj@gmail.com>
 % http://www.posquit0.com
 %
+% Simplified by: Carlos Vigo
+% Single file approach with cvs/ data folder
+%
 % Template license:
 % CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 %
 
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%     Configuration
+%     Document Class & Packages
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%%% Themes: Awesome-CV
 \documentclass[]{awesome-cv}
 \usepackage{textcomp}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Visual Configuration (ex cv_config.tex)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%% Override a directory location for fonts(default: 'fonts/')
 \fontdir[fonts/]
 
@@ -41,128 +46,108 @@
 
 %%% Override a separator for social informations in header(default: ' | ')
 %\headersocialsep[\quad\textbar\quad]
-    \begin{document}
-    
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%     Profile
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\begin{center}
-	\headerfirstnamestyle{First Name} \headerlastnamestyle{Surname} \\
-	\vspace{2mm}
-	{\hspace{0.8cm}\faEnvelope\ email@gmail.com}  |  {\faMobile\ (+34) 999999999}  |  {\faMapMarker\ City, Country} 
-	\newline {\faLink\ \href{https://www.linkedin.com/in/your-linkedin-page/}{https://www.linkedin.com/in/your-linkedin-page/}}
-\end{center}
 
-\cvsection{Skills}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Load CV Data from cvs/ folder
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% CHANGE THIS LINE to point to your CV data file:
+\input{cvs/cv_data_carlos_en.tex}
+% Other examples:
+% \input{cvs/cv_data_carlos_en.tex}
+% \input{cvs/cv_data_john_en.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Language-based Labels (Auto-detected from \cvLang)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% English labels (default)
+\newcommand{\labelSkills}{Skills}
+\newcommand{\labelExperience}{Experience}
+\newcommand{\labelProjects}{Projects}
+\newcommand{\labelEducation}{Education}
+\newcommand{\labelLanguages}{Languages:}
+\newcommand{\labelFrameworks}{Frameworks:}
+\newcommand{\labelDatabases}{Databases:}
+\newcommand{\labelTechnologies}{Technologies / Tools:}
+\newcommand{\labelPractices}{Skills and Practices:}
+
+% Spanish labels (override if \cvLang = es)
+% Using string comparison instead of token comparison
+\RequirePackage{ifthen}
+\ifthenelse{\equal{\cvLang}{es}}{
+    \renewcommand{\labelSkills}{Competencias}
+    \renewcommand{\labelExperience}{Experiencia}
+    \renewcommand{\labelProjects}{Proyectos}
+    \renewcommand{\labelEducation}{Educación}
+    \renewcommand{\labelLanguages}{Lenguajes:}
+    \renewcommand{\labelFrameworks}{Frameworks:}
+    \renewcommand{\labelDatabases}{Bases de datos:}
+    \renewcommand{\labelTechnologies}{Herramientas y tecnologías:}
+    \renewcommand{\labelPractices}{Idiomas y Habilidades:}
+}{
+    % Keep English labels (already defined above)
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Begin Document
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Profile Header
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Set personal information for awesome-cv header
+\name{\cvFirstName}{\cvLastName}
+\email{\cvEmail}
+\mobile{\cvPhone}
+\location{\cvLocation}
+\linkedin{car-vigo}  % Just the username part
+
+% Generate the header with position
+\makecvheader
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Skills Section
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\expandafter\cvsection\expandafter{\labelSkills}
 \begin{cventries}
-	\cventry
-	{}
-	{\def\arraystretch{1.15}{\begin{tabular}{ l l }
-		Languages:  & {\skill{ Java, JavaScript, TypeScript, SQL, HTML, CSS}} \\
-		Frameworks:  & {\skill{ Spring, Angular.}} \\
-		Databases:  & {\skill{ MySQL, PostgreSQL (with PostGIS module), Neo4j, Oracle, SQLite.}} \\
-		Technologies / Tools: \hspace{0.05cm} & {\skill{ Docker, Docker Swarm, Jenkins, RabbitMQ, Kafka, SonarQube, Maven, npm, Git.}} \\
-		Practices:  & {\skill{ Agile, Scrum, SOLID Principles, Test-Driven Development, Code Reviews.}} \\
-		\end{tabular}}}
-	{}
-	{}
-	{}
+    \cventry
+    {}
+    {\def\arraystretch{1.15}{\begin{tabular}{ l l }
+        \labelLanguages  & {\skill{\cvSkillLanguages}} \\
+        \labelFrameworks  & {\skill{\cvSkillFrameworks}} \\
+        % \labelDatabases  & {\skill{\cvSkillDatabases}} \\
+        \labelTechnologies \hspace{0.05cm} & {\skill{\cvSkillTechnologies}} \\
+        \labelPractices  & {\skill{\cvSkillPractices}} \\
+    \end{tabular}}}
+    {}
+    {}
+    {}
 \end{cventries}
 \vspace{-7mm}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%     Experience
+%     Experience Section
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\cvsection{Experience}
+\expandafter\cvsection\expandafter{\labelExperience}
 \begin{cventries}
-	\cventry
-	{Software Engineer}
-	{Company name}
-	{City, Country}
-	{Date From – Date To}
-	{\begin{cvitems}
-		\vspace{0.5mm}
-		\item {Built a real-time monitoring system for the devices that the company has in hundreds of hotels around the world. Kafka, Flink and a graph database (Neo4j) deployed in a Docker Swarm cluster.}
-		\item {Improved the algorithm that processes the status of the hotels given their devices\textquotesingle{} parameters, reducing 95\% of the processing time.}
-		\item {Implemented a solution to centralize the communications with all the different property management systems (PMS). With it, we got rid of duplicate code that we had in multiple platforms that need to interact with hotels.}
-		\end{cvitems}}
-
-	\cventry
-	{Software Engineer}
-	{Company Name}
-	{City, Country}
-	{Date From – Date To}
-	{\begin{cvitems}
-		\vspace{0.5mm}
-		\item {Led a team of five people to build a water quality analysis platform. Drones and USVs collected the water samples.}
-		\item {Designed and developed an algorithm to determine the best sea route and the estimated time for USVs to collect all the water samples they need.}
-		\item {Built a collaborative toponymy platform with over 1.5 million place names and their metadata.}
-		\item {Suggested and implemented a CI / CD methodology using Jenkins and SonarQube.}
-		\end{cvitems}}
-
-	\cventry
-	{Web Developer (Internship)}
-	{Company Name}
-	{City, Country}
-	{Date From – Date To}
-	{\begin{cvitems}
-		\vspace{0.5mm}
-		\item {Developed two websites using PHP, HTML, CSS, JavaScript and MySQL.}
-		\end{cvitems}}
-\end{cventries}
-
-\cvsection{Projects}
-\begin{cventries}
-	\vspace{-3mm}
-	\cventry
-	{}
-	{Crossbar Challenge \vspace{-5mm}}
-	{Unity, C\#, Blender \vspace{-5mm}}
-	{}
-	{\begin{cvsectionnormaltext}
-		\item {Football game with almost 100K downloads in the play store. 
-		\newline \faLink\ \href{https://play.google.com/store/apps/details?id=com.DABCStudios.CrossbarChallenge}{https://play.google.com/store/apps/details?id=com.DABCStudios.CrossbarChallenge}}
-	\end{cvsectionnormaltext}}
-
-	\vspace{-3mm}
-	\cventry
-	{}
-	{Egg Incubator \vspace{-5mm}}
-	{Java, Python, C++ (Qt Framework), Android, Raspberry Pi \vspace{-5mm}}
-	{}
-	{\begin{cvsectionnormaltext}
-		\item{Monitoring and control system for an egg incubator, using a Raspberry Pi. Controlled by an Android app, it is possible to set up the target temperature / humidity and other parameters. Also able to perform manual operations, activating / deactivating the relays to connect lights, resistances, open the door, etc.}
-	\end{cvsectionnormaltext}}	
-	
-	\vspace{-3mm}
-	\cventry
-	{}
-	{Clean Code and SOLID Principles course \vspace{-5mm}}
-	{}
-	{}
-	{\begin{cvsectionnormaltext}
-		\item{Published a course on how to write cleaner code.
-		\newline \faLink\ \href{https://www.udemy.com/course/principios-solid-y-clean-code-escribe-codigo-de-calidad/}{https://www.udemy.com/course/principios-solid-y-clean-code-escribe-codigo-de-calidad/}}
-	\end{cvsectionnormaltext}}
-	
-	\vspace{-5mm}
-	
+    \loadExperienceData
 \end{cventries}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%     Education
+%     Projects Section
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\expandafter\cvsection\expandafter{\labelProjects}
+\begin{cventries}
+    \loadProjectsData
+\end{cventries}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Education Section
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \vspace{8mm}
-\cvsection{Education}
+\expandafter\cvsection\expandafter{\labelEducation}
 \begin{cventries}
-	\vspace{-3mm}
-	\cventry
-	{}
-	{University of Santiago de Compostela \vspace{-5mm}}
-	{Santiago de Compostela, Spain \vspace{-5mm}}
-	{Date From – Date To \vspace{-5mm}}
-	{\begin{cvsectionnormaltext} 
-		\item{BSc in Computer Science (8.2/10)}
-	\end{cvsectionnormaltext}}
+    \loadEducationData
 \end{cventries}
 
 \end{document}

@@ -1,0 +1,168 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     CV Data Configuration
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% LANGUAGE: Set 'en' for English or 'es' for Spanish
+\newcommand{\cvLang}{en}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Personal Information
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\cvFirstName}{Carlos}
+\newcommand{\cvLastName}{Vigo}
+\newcommand{\cvEmail}{c.vigocarlos@gmail.com}
+\newcommand{\cvPhone}{(+54) 1161085488}
+\newcommand{\cvLocation}{Buenos Aires, Argentina}
+\newcommand{\cvLinkedIn}{https://www.linkedin.com/in/car-vigo/}
+
+% Professional title
+\position{Software Quality Architect}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Skills
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\cvSkillLanguages}{Python, TypeScript, SQL, LaTeX, Bash}
+\newcommand{\cvSkillFrameworks}{Playwright, Selenium, Appium, Pytest, Cucumber}
+% \newcommand{\cvSkillDatabases}{MySQL, PostgreSQL (with PostGIS), Neo4j, Oracle, SQLite}
+\newcommand{\cvSkillTechnologies}{GitHub Actions, GitLab, Azure, Docker, BrowserStack, Jenkins, Jira, Linux, Postman}
+\newcommand{\cvSkillPractices}{English B2, Public Speaking, Scrum, CI/CD, BDD, Page Object Model}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Experience
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\loadExperienceData}{
+    % Experience 1
+    \cventry
+    {Software Quality Architect}
+    {Baufest}
+    {Buenos Aires, Argentina}
+    {April 2020 -- Present}
+    {\begin{cvitems}
+        \vspace{0.5mm}
+        \item {Drove successful delivery of automation programs, achieving 95\% client satisfaction and 100\% on-time commitments by leading QA engineering teams and engaging stakeholders effectively.}
+        \item {Accelerated automation project setup by reducing time to the first functional test from days to hours through a reusable accelerator framework and standardized project templates.}
+        \item {Raised technical bar and standardized QA practice, boosting productivity for 10+ engineers across engagements via expert support, hands-on mentoring, and dissemination of automation best practices.}
+        \item {Consistently unblocked critical automation challenges, enabling 100\% automated regression coverage for the most complex product areas through proactive research and targeted proof-of-concepts.}
+    \end{cvitems}}
+    
+    % Experience 2
+    \cventry
+    {Lead Software Engineer in Test}
+    {Baufest - INVAP}
+    {Bariloche, Argentina}
+    {August 2023 -- September 2025}
+    {\begin{cvitems}
+        \vspace{0.5mm}
+        \item {Owned the quality and automation strategy for a radar monitoring and configuration platform serving civil and military airports.}
+        \item {Designed and built a bespoke Python automation framework from scratch handling complex integrations (APIs, RabbitMQ, Docker), achieving 80\% backend coverage and reducing critical defects and regression effort.}
+        \item {Cut certification effort by 90\% for new customers and product releases by designing a data-driven automation architecture that reuses deployment configuration files.}
+        \item {Reduced core feature test environment setup from 1 day to 10 minutes by creating an orchestration bash script to simulate states across multiple subsystem mocks.}
+        \item {Eliminated 100\% of formatting errors and cross-version inconsistencies in certification documentation by creating a centralized LaTeX template project, replacing error-prone Word-based processes.}
+        \item {Managed the end-to-end testing lifecycle, leading test design, planning, execution, and results reporting.}
+        \item {Proactively collaborated with stakeholders and development teams across the SDLC to identify and prevent defects early.}
+        \item {Presented automation progress and strategic value to key stakeholders, ensuring visibility of QA outcomes and alignment with product objectives.}
+        \item {Designed and implemented an audit reporting system to ensure 100\% traceability of the test environment, automatically capturing the versions of each container and configuration file used in every execution.}
+    \end{cvitems}}
+
+
+    % Experience 3
+    \cventry
+    {Test Automation Engineer}
+    {Baufest - Everdriven}
+    {United States}
+    {February 2023 -- August 2023}
+    {\begin{cvitems}
+        \vspace{0.5mm}
+        \item {Designed and executed the automation strategy for a U.S. student transportation platform, ensuring safety and reliability across its web and mobile ecosystem.}
+        \item {Shortened each regression run by 25+ minutes by implementing cookie-based session reuse, eliminating re-login for 50+ tests and optimizing pipeline resource usage.}
+        \item {Fully automated test reporting and quality visibility by integrating Playwright with the Jira Xray API, enabling immediate synchronization of results and evidence after every run.}
+        \item {Increased CI/CD stability by leading the migration from WebdriverIO to Playwright, drastically reducing flaky failures via native auto-wait mechanisms.}
+        \item {Ensured quality and compatibility for the critical mobile experience by integrating with BrowserStack, enabling execution across a broad matrix of real devices and OS versions.}
+        \item {Owned component-level API testing strategy with Postman to validate business rules directly at the API layer, optimizing test effort.}
+        \item {Managed and maintained CI pipelines in Azure DevOps, configuring automated test workflows as a key quality gate in the release cycle.}
+        \item {Designed the workflow to embed automated testing within an agile SDLC, securing collaboration and continuous value delivery.}
+    \end{cvitems}}
+    
+    % Experience 4
+    \cventry
+    {Test Automation Engineer}
+    {Baufest - Magint Global}
+    {United States}
+    {September 2022 -- January 2023}
+    {\begin{cvitems}
+        \vspace{0.5mm}
+        \item {Led quality strategy for a data-driven talent search platform, ensuring accuracy and reliability across complex filters, visualizations, and recommendations for U.S. enterprises.}
+        \item {Implemented a mandatory CI/CD quality gate, accelerating developer feedback by running a strategic test subset on every pull request and ensuring 100\% of merged code met quality standards.}
+        \item {Safeguarded integrity of complex data visualizations (maps and charts) in a highly variable environment by designing and implementing a visual regression strategy with Playwright using mocked data to validate frontend rendering in isolation.}
+        \item {Owned end-to-end automated test design and development using Playwright within an integrated development environment.}
+        \item {Managed configuration, execution, and analysis of test reports (Jira Xray), communicating product quality status to engineering and product teams.}
+        \item {Maintained and evolved test selectors (data-testid) directly in the React codebase, strengthening robustness and precision of the automation suite.}
+    \end{cvitems}}
+
+    % Experience 5
+    
+    \cventry
+    {Test Automation Engineer}
+    {Baufest - Interbanking}
+    {Buenos Aires, Argentina}
+    {June 2021 -- September 2022}
+    {\begin{cvitems}
+        \vspace{0.5mm}
+        \item {Assured quality and reliability of a B2B treasury and payments platform, safeguarding security and integrity of financial operations across enterprises and banks nationwide.}
+        \item {Mentored a team of three junior QA engineers through onboarding, enabling their successful integration and serving as primary support for their growth in automation.}
+        \item {Modernized automation strategy by leading the migration from legacy Selenium to a robust WebdriverIO solution, improving scalability and maintainability of automated tests.}
+        \item {Increased suite robustness by integrating the framework with the database, enabling data manipulation and queries to ensure consistent test preconditions.}
+        \item {Ensured 100\% QA lifecycle traceability and visibility by integrating the framework with Jira Xray, automating case synchronization and reporting to eliminate information silos.}
+        \item {Designed UI and API test cases with a BDD approach (Cucumber), using both Java (Karate) and TypeScript (WebdriverIO).}
+        \item {Managed execution and maintenance of automated tests in Jenkins, ensuring quality in every deployment cycle.}
+    \end{cvitems}}
+
+
+    % Experience 6
+    \cventry
+    {Software Quality Analyst}
+    {Baufest - Constrans}
+    {Lima, Perú}
+    {April 2020 -- June 2021}
+    {\begin{cvitems}
+        \vspace{0.5mm}
+        \item {Owned quality assurance for an end-to-end logistics platform optimizing critical container operations, ensuring accuracy and efficiency in storage, transport, and distribution.}
+        \item {Ensured precision in critical business calculations, preventing billing and logistics errors by validating complex business rules (weights, multi-client rates) via advanced SQL queries.}
+        \item {Owned the design, planning, and execution of functional test cases for new features and regressions.}
+        \item {Managed detailed defect reporting and tracking in Jira Xray, collaborating with engineering to ensure timely and correct resolution.}
+    \end{cvitems}}
+
+
+
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Projects
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\loadProjectsData}{
+    \vspace{-3mm}
+    \cventry
+    {}
+    {QA Automation Mentorship Program \vspace{-5mm}}
+    {Testing, Automation, Professional Development \vspace{-5mm}}
+    {}
+    {\begin{cvsectionnormaltext}
+        \item{Mentored and trained two professionals with no prior testing experience, developing them into Mid-Level QAs; one now leads a QA project.}
+    \end{cvsectionnormaltext}}
+    
+    \vspace{-5mm}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Education
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\loadEducationData}{
+    \vspace{-3mm}
+    \cventry
+    {}
+    {National University of Avellaneda \vspace{-5mm}}
+    {Buenos Aires, Argentina \vspace{-5mm}}
+    {2018 -- 2022 \vspace{-5mm}}
+    {\begin{cvsectionnormaltext} 
+        \item{Computer Engineering}
+    \end{cvsectionnormaltext}}
+}
